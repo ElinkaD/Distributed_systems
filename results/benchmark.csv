@@ -1,0 +1,6 @@
+node_count,algorithm,interval_ms,wall_seconds,coverage_all,logical_sends,recipient_copies
+128,gossip_push_pull,100,0.5876927999925101,1.0,38570,38570
+256,gossip_push_pull,100,1.237585399998352,1.0,77136,77136
+512,gossip_push_pull,100,3.1202539000078104,1.0,154243,154243
+1024,gossip_push_pull,100,8.360174599991296,1.0,308458,308458
+256,gossip_push_pull,10,20.056788600006257,1.0,769001,769001

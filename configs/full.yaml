@@ -1,0 +1,37 @@
+base:
+  algorithm: gossip_push
+  node_count: 256
+  duration_ms: 10000
+  seed: 20261213
+  payload_bytes: 1024
+  failed_fraction: 0.0
+  multicast_group_size: 32
+  fanout: 3
+  interval_ms: 100
+  network:
+    loss_probability: 0.0
+    min_latency_ms: 5
+    max_latency_ms: 20
+    bandwidth_mbps: 10
+repetitions: 30
+experiments:
+  E1:
+    parameter: node_count
+    values: [128, 256, 512, 1024]
+    algorithms: [unicast, multicast, broadcast, gossip_push, gossip_pull, gossip_push_pull]
+  E2:
+    parameter: network.loss_probability
+    values: [0.0, 0.05, 0.1, 0.2, 0.3, 0.5]
+    algorithms: [unicast, multicast, broadcast, gossip_push, gossip_pull, gossip_push_pull]
+  E3:
+    parameter: failed_fraction
+    values: [0.0, 0.05, 0.1, 0.2, 0.3]
+    algorithms: [unicast, multicast, broadcast, gossip_push, gossip_pull, gossip_push_pull]
+  E4:
+    parameter: fanout
+    values: [1, 2, 3, 5, 10]
+    algorithms: [gossip_push, gossip_pull, gossip_push_pull]
+  E5:
+    parameter: interval_ms
+    values: [10, 50, 100, 200, 500]
+    algorithms: [gossip_push, gossip_pull, gossip_push_pull]

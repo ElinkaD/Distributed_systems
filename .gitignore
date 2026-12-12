@@ -1,0 +1,11 @@
+.venv/
+.venv312/
+.python/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.py[cod]
+*.egg-info/
+results/debug/
+results/*.log
+.cache/
