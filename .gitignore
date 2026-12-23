@@ -9,3 +9,10 @@ __pycache__/
 results/debug/
 results/*.log
 .cache/
+
+/demo/
+~$*.docx
+*.ogg
+*.mp3
+*.wav
+*.mp4
